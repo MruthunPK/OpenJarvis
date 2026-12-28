@@ -151,7 +151,6 @@ export function Sidebar() {
                 Personal AI assistant
               </div>
             </div>
-            <div className="ml-auto self-start mt-1 w-1.5 h-1.5 rounded-full" style={{ background: 'var(--color-success)' }} aria-label="Assistant interface ready" />
           </div>
 
           {/* Model badge */}
