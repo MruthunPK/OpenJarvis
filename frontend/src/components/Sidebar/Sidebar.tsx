@@ -126,6 +126,34 @@ export function Sidebar() {
             </div>
           </div>
 
+          {/* Personal assistant identity */}
+          <div className="mx-3 mb-3 flex items-center gap-3 px-3 py-3 rounded-xl"
+            style={{
+              background: 'linear-gradient(135deg, var(--color-accent-subtle), var(--color-bg-secondary))',
+              border: '1px solid var(--color-border)',
+            }}
+          >
+            <div
+              className="w-9 h-9 rounded-xl flex items-center justify-center shrink-0"
+              style={{
+                color: 'var(--color-on-accent)',
+                background: 'var(--color-accent)',
+                boxShadow: '0 0 18px var(--color-accent-glow)',
+              }}
+            >
+              <Bot size={19} />
+            </div>
+            <div className="min-w-0">
+              <div className="text-sm font-semibold tracking-[0.16em]" style={{ color: 'var(--color-text)' }}>
+                JARVIS
+              </div>
+              <div className="text-[10px] tracking-[0.12em] uppercase" style={{ color: 'var(--color-text-tertiary)' }}>
+                Personal AI assistant
+              </div>
+            </div>
+            <div className="ml-auto self-start mt-1 w-1.5 h-1.5 rounded-full" style={{ background: 'var(--color-success)' }} aria-label="Assistant interface ready" />
+          </div>
+
           {/* Model badge */}
           <button
             onClick={() => setCommandPaletteOpen(true)}
